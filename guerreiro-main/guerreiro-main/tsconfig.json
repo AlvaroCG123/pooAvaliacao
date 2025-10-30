@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    // Define o padrão moderno de JavaScript que será gerado
+    "target": "es2015",
+
+    // Usa o sistema de módulos padrão do Node.js
+    "module": "commonjs",
+
+    // Bibliotecas modernas (permite usar endsWith, includes, etc.)
+    "lib": ["es2015", "dom"],
+
+    // Permite import/export de forma mais flexível
+    "esModuleInterop": true,
+
+    // Ativa verificações mais rigorosas de tipo
+    "strict": true,
+
+    // Ignora verificações de tipos de bibliotecas externas (evita erros chatos)
+    "skipLibCheck": true
+  }
+}
